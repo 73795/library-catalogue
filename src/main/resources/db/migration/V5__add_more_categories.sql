@@ -6,7 +6,7 @@ VALUES
     ('Thriller'),
     ('Horror'),
     ('Fantasy'),
-    ('Science Fiction'),secret
+    ('Science Fiction'),
     ('Romance'),
     ('Historical Fiction'),
     ('Adventure'),
