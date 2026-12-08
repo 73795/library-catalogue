@@ -22,11 +22,11 @@
 
 ## Links
 
-- GitHub repository: [Add repository URL]
+- GitHub repository: https://github.com/73795/library-catalogue
 - YouTube recording: [Add shared YouTube recording URL]
 - PowerPoint: [presentation.pptx](presentation.pptx)
 - PDF: Not included.
-- Hosted demo: [Add public application URL after deployment]
+- Hosted demo: https://library-catalogue.onrender.com/
 
 ## Learning Objectives
 
@@ -206,11 +206,13 @@ Verified examples include:
 
 ### Deployment
 
-The application uses a PostgreSQL database hosted on Neon.
+The PostgreSQL database is hosted on Neon.
 
 The Java web application is being deployed using Render.
 
-Public application URL: [To be added after successful deployment]
+Public application URL: https://library-catalogue.onrender.com/
+
+The application is publicly accessible through the web browser.
 
 ### Screenshots
 
