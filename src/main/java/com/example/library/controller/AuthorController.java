@@ -21,6 +21,9 @@ public class AuthorController {
 
     @Post
     public HttpResponse<Author> createAuthor(@Body Author author) {
+        System.out.println("FIRST NAME: " + author.getFirstName());
+        System.out.println("LAST NAME: " + author.getLastName());
+
         Author savedAuthor = authorRepository.save(author);
         return HttpResponse.created(savedAuthor);
     }
