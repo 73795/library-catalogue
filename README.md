@@ -5,7 +5,7 @@
 
 **Team members:**
 
-- **Banu Asgarova** — Student ID: 73795 — GitHub: [BanuAsgarova73795](https://github.com/BanuAsgarova73795)
+- **Banu Asgarova** — Student ID: 73795 — GitHub: [BanuAsgarova73795](https://github.com/73795)
     - Developed the Library Catalogue application
     - Implemented the Java REST API using Micronaut
     - Created the PostgreSQL database structure and Flyway migrations
