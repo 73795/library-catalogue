@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Catalogue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Library Catalogue</h1>
+    <p>Manage your books in one place</p>
+</header>
+
+<main>
+    <section class="search-section">
+        <h2>Find a Book</h2>
+        <input type="text" id="searchInput"
+               placeholder="Search by book title...">
+        <button id="searchButton">Search</button>
+        <button id="showAllButton">Show All</button>
+    </section>
+
+    <section class="form-section">
+        <h2>Add a New Author</h2>
+
+        <form id="authorForm">
+            <input type="text" id="firstName"
+                   placeholder="First name" required>
+
+            <input type="text" id="lastName"
+                   placeholder="Last name" required>
+
+            <button type="submit">Add Author</button>
+        </form>
+    </section>
+
+    <section class="form-section">
+        <h2 id="formTitle">Add a New Book</h2>
+
+        <form id="bookForm">
+            <input type="text" id="title"
+                   placeholder="Book title" required>
+
+            <input type="text" id="isbn"
+                   placeholder="ISBN">
+
+            <input type="number" id="publicationYear"
+                   placeholder="Publication year" min="1">
+
+            <select id="authorId" required>
+                <option value="">Choose an author</option>
+            </select>
+
+            <select id="categoryId" required>
+                <option value="">Choose a category</option>
+            </select>
+
+            <button type="submit" id="submitButton">
+                Add Book
+            </button>
+
+            <button type="button" id="cancelButton"
+                    hidden>
+                Cancel
+            </button>
+        </form>
+    </section>
+
+    <p id="message"></p>
+
+    <section class="books-section">
+        <h2>All Books</h2>
+        <div id="booksList"></div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
