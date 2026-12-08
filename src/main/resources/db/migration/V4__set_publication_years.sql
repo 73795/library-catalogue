@@ -2,7 +2,7 @@ UPDATE books
 SET publication_year = 1937
 WHERE title = 'Vaqif';
 
-UPDATE bookssecret
+UPDATE books
 SET publication_year = 1937
 WHERE title = 'Yene o bag olaydi';
 
