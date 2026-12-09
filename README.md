@@ -44,19 +44,21 @@ After watching this presentation, viewers should understand:
 
 ## Contents and Timestamps
 
-*Final timestamps will be added after recording.*
+- 00:00:00 Introduction
+- 00:04:22 Web and Java foundations
+- 00:15:59 Micronaut theory
+- 00:28:30 Comparison and performance
+- 00:37:52 Project setup
+- 00:47:37 REST API code walkthrough
+- 01:04:13 Database and SQL
+- 01:17:59 Validation and error handling
+- 01:25:24 Frontend
+- 01:32:25 Demonstration
+- 01:38:20 Testing
+- 01:47:04 Documentation and deployment
+- 01:52:51 Evaluation and summary
 
-- 00:00 Introduction
-- [Time] Introduction to Micronaut
-- [Time] Micronaut architecture and project structure
-- [Time] Java application implementation
-- [Time] PostgreSQL database and Flyway migrations
-- [Time] REST API and CRUD operations
-- [Time] Frontend implementation
-- [Time] Validation and error handling
-- [Time] Testing and application demonstration
-- [Time] Deployment
-- [Time] Conclusion
+The recording uses AI-generated narration that follows the speaker notes in `presentation.pptx`.
 
 ## Application Overview
 
