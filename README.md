@@ -24,7 +24,7 @@
 
 - GitHub repository: https://github.com/73795/library-catalogue
 - YouTube recording: https://youtu.be/Ym0WMuyDgRc
-- PowerPoint: [presentation.pptx](presentation.pptx)
+- PowerPoint: https://github.com/73795/library-catalogue/blob/main/presentation.pptx
 - PDF: Not included.
 - Hosted demo: https://library-catalogue.onrender.com/
 
